@@ -1,3 +1,5 @@
+//name : Vikani Pal 
+//Roll no. : IT-080
 #include <stdio.h>
 
 void calculate(float p, float r, int n);   /* declaration */
